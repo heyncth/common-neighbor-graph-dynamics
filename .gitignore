@@ -27,3 +27,6 @@ __pycache__/
 # local env
 .venv/
 venv/
+
+# local email drafts (not for repo)
+email/
