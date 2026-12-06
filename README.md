@@ -39,7 +39,11 @@ congraph-cycles/
 │   ├── counterexamples.md
 │   └── novelty.md
 ├── docs/
-│   └── doc_errata.md         # stale text to fix in math-discovery before PDF/OEIS
+│   ├── doc_errata.md         # stale text to fix in math-discovery before PDF/OEIS
+│   ├── oeis_draft_Qn_A397785.txt   # OEIS draft for A397785 = Q(n)
+│   ├── oeis_draft_Ln.txt           # OEIS draft for A399891 = L(n)
+│   ├── summary_n2_n10.tex
+│   └── summary_n2_n10.pdf
 ├── results/                  # VERIFIED outputs (do not edit)
 │   ├── exp012_labeled_n2_to_n7.json
 │   ├── exp013_results_n8.json
@@ -123,12 +127,12 @@ python src/exp019_model_count.py      # Q_model matches Q(2..10), Q(11)=38
 python src/exp019_structure_n10.py    # 28 fixed classes, sum class sizes = 376372
 ```
 
-## Sequences (OEIS candidates)
+## Sequences (OEIS)
 
-- **L(n), n≥2:** `1, 2, 6, 23, 89, 451, 2503, 19452, 149596` — attractors of iterated `con` on labeled graphs.
-- **Q(n), n≥2:** `1, 2, 3, 5, 7, 10, 14, 20, 28` — unlabeled graphs with `con(G) ≅ G` (Euler product in `discovery/proof.md`).
+- **[A399891](https://oeis.org/A399891) — L(n), n≥2:** `1, 2, 6, 23, 89, 451, 2503, 19452, 149596` — attractors of iterated `con` on labeled graphs.
+- **[A397785](https://oeis.org/A397785) — Q(n), n≥2:** `1, 2, 3, 5, 7, 10, 14, 20, 28` — cycles of `con` on isomorphism classes = unlabeled graphs with `con(G) ≅ G` (Euler product in `discovery/proof.md`).
 
-Not found on OEIS as of 2026-12-07 (9 terms each).
+Official OEIS entries (allocated 2026-12-07): drafts in `docs/oeis_draft_Qn_A397785.txt`, `docs/oeis_draft_Ln.txt`.
 
 ## Integrity
 

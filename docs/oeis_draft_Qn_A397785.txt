@@ -1,0 +1,24 @@
+%S 1,2,3,5,7,10,14,20,28
+%N Number of cycles of the common-neighbor map con acting on isomorphism classes of simple graphs on n vertices.
+%C For a simple graph G on n vertices, con(G) is the simple graph on the same vertex set in which u != v are adjacent iff u and v have at least one common neighbor in G (adjacency in G is irrelevant).
+%C a(n) counts cycles of this map acting on isomorphism classes of simple graphs on n vertices, verified by exhaustive enumeration for 2 <= n <= 10 (geng + BLISS).
+%C For n <= 10 every cycle on isomorphism classes is a fixed point, so a(n) equals the number of unlabeled graphs G on n vertices with con(G) isomorphic to G.
+%C Assuming every cycle on isomorphism classes is a fixed point for all n (Hypothesis H, verified for n <= 10 and open in general), the fixed isomorphism classes are precisely the disjoint unions of K_1, cliques K_m (m >= 3), and odd cycles C_b (b >= 5). K_2 and even cycles are excluded since con(K_2) = 2*K_1 and con(C_{2k}) is not isomorphic to C_{2k}.
+%C Under this hypothesis, a(11) = 38 and a(12) = 52 (not yet verified by exhaustive enumeration).
+%C a(0) = a(1) = 1 (empty graph and K_1).
+%C The corresponding count of cycles on labeled simple graphs is 1, 2, 6, 23, 89, 451, 2503, 19452, 149596 for n = 2..10.
+%H Nguyen Cong Thuan Huy, <a href="https://github.com/heyncth/common-neighbor-graph-dynamics">Code and verification data</a>.
+%F Assuming every cycle on isomorphism classes is a fixed point (verified for 2 <= n <= 10):
+%F G.f.: Product_{m>=1} (1 - x^m)^(-b(m)), where b(2) = 0, b(m) = 2 for odd m >= 5, and b(m) = 1 otherwise (Euler transform of 1, 0, 1, 1, 2, 1, 2, 1, 2, ...).
+%F Equivalently, a(n) is the number of integer partitions of n with no part equal to 2 in which each odd part b >= 5 is colored in one of 2 ways (representing K_b or C_b) and all other parts are uncolored (representing K_m).
+%e a(2) = 1: 2*K_1.
+%e a(3) = 2: 3*K_1, K_3.
+%e a(4) = 3: 4*K_1, K_3 + K_1, K_4.
+%e a(5) = 5: 5*K_1, K_3 + 2*K_1, K_4 + K_1, K_5, C_5.
+%e a(6) = 7: 6*K_1, K_3 + 3*K_1, 2*K_3, K_4 + 2*K_1, K_5 + K_1, C_5 + K_1, K_6.
+%o (PARI) \\ relies on the fixed-point characterization; matches enumeration for 2 <= n <= 10
+%o a(n) = polcoeff(prod(m=1, n, 1/(1 - x^m)^if(m==2, 0, if(m%2==1 && m>=5, 2, 1)), 1 + O(x^(n+1))), n);
+%Y Cf. A000088 (unlabeled graphs on n nodes), A000041 (partitions of n), A006125 (labeled graphs on n nodes), A399891 (labeled cycles of con).
+%K nonn,more
+%O 2,3
+%A _Nguyen Cong Thuan Huy_, Dec 07 2026

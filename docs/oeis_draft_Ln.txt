@@ -1,29 +1,35 @@
-%N Number of cycles of the common-neighbor operator con on labeled simple
-%N graphs with n vertices (attractors of the functional graph of con).
-%N con(G) has the same vertex set and joins u,v iff they have a common
-%N neighbor in G (edge uv of G itself irrelevant).
 %S 1,2,6,23,89,451,2503,19452,149596
-%C Labeled cycle counts L(n) for the common-neighbor map, n=2..10, from
-%C exhaustive enumeration (geng + BLISS isomorphism, then orbit-stabilizer
-%C on each fixed class). Under Hypothesis H (quotient cycles are fixed
-%C points, verified n<=10), L(n)=sum_{[G]} n!/(|Aut(G)|*per(G)) over
-%C disjoint unions of K1, Ka (a>=3), Cb (b odd >=5), with
-%C per(G)=lcm of p(Cb) on cycle blocks, p(m)=min{t>=1: 2^t = +/-1 (mod m)}.
-%C Period 5 first occurs at n=11 via C11 alone: 11!/(22*5)=362880 labeled
-%C 5-cycles (only period-5 source at n=11). Quotient counts Q(n) are
-%C A?????? (cross-ref): 1,2,3,5,7,10,14,20,28 for n=2..10.
-%C Email: nguyencongthuanhuy@gmail.com
-%C Code: https://github.com/heyncth/common-neighbor-graph-dynamics
-%F a(n) = sum_{[G] con-fixed on n} n!/(Aut(G)*per(G)) under Hypothesis H.
-%F a(n) = sum_{k} c_k(n) with c_k from Moebius inversion on Phi_d(z)
-%F Phi_d(z)=exp(e^z-1-z^2/2 + sum_{b odd>=5, 2^d = +/-1 (mod b)} z^b/(2b)).
-%F Condition is 2^d = +/-1 (mod b), NOT b|(2^{2d}-1) (fails at b=15,d=2).
-%e n=7: 205 fixed + 2*126 period-2 + 3*120 period-3 = 817 cyclic states
-%e but L(7)=451 counts cycles not states: 205+126+120=451.
-%e n=10: L(10)=149596=18820+34776+96000; cyclic states 376372.
-%o PARI: not closed-form yet; see GitHub repo for enumeration scripts.
-%Y Cf. A000088 (total labeled graphs on n nodes).
-%Y Cf. A?????? quotient fixed-class counts Q(n)=1,2,3,5,7,10,14,20,28.
+%N Number of cycles of the common-neighbor map con acting on labeled simple graphs on n vertices.
+%C For a simple graph G on n vertices, con(G) is the simple graph on the same vertex set in which u != v are adjacent iff u and v have at least one common neighbor in G (adjacency in G is irrelevant).
+%C a(n) counts cycles (attractors) of this map on the 2^(n*(n-1)/2) labeled simple graphs on n vertices, not the total number of cyclic states. Verified by exhaustive enumeration of isomorphism classes for 2 <= n <= 10 (geng + BLISS) combined with the orbit-stabilizer theorem.
+%C Cycle lengths for n <= 10 are 1, 2, or 3. Breakdown by cycle length (c_1, c_2, c_3): n=5: (17, 6, 0); n=7: (205, 126, 120); n=10: (18820, 34776, 96000).
+%C Assuming every cycle on isomorphism classes is a fixed point (Hypothesis H in A397785, verified for n <= 10 and open in general), the attractors are disjoint unions of K_1, cliques K_m (m >= 3), and odd cycles C_b (b >= 5). On C_b, con doubles step distances mod b, giving period p(b) = min{t >= 1 : 2^t == +-1 (mod b)} (note that b | (2^(2t) - 1) is necessary but not sufficient for composite b, failing first at b = 15, t = 2 where p(15) = 4).
+%C Under this hypothesis, period 5 first appears at n = 11 via C_11 (11!/(22*5) = 362880 labeled 5-cycles), giving conjectural values a(11) = 1316373 and a(12) = 11629039 (not yet verified by exhaustive enumeration).
+%H Nguyen Cong Thuan Huy, <a href="https://github.com/heyncth/common-neighbor-graph-dynamics">Code and verification data</a>.
+%F Assuming every cycle on isomorphism classes is a fixed point (verified for 2 <= n <= 10):
+%F a(n) = Sum_{[G]} n! / (|Aut(G)| * per(G)), summed over isomorphism classes [G] of disjoint unions of K_1, K_m (m >= 3), and odd cycles C_b (b >= 5) on n vertices, where per(G) is the lcm of component periods (p(K_m) = 1, p(C_b) = min{t >= 1 : 2^t == +-1 (mod b)}).
+%F Equivalently, a(n) = Sum_{k>=1} (1/k) * Sum_{d|k} mu(k/d) * n! * [z^n] exp(exp(z) - 1 - z^2/2 + Sum_{b odd >= 5, 2^d == +-1 (mod b)} z^b/(2*b)).
+%e a(5) = 23: 17 labeled fixed points + 6 two-cycles (the 12 labeled 5-cycles pair up into 6 cycles of length 2).
+%e a(7) = 451: 205 fixed points + 126 two-cycles + 120 three-cycles (covering 205 + 2*126 + 3*120 = 817 cyclic labeled graphs).
+%e a(10) = 149596: 18820 fixed points + 34776 two-cycles + 96000 three-cycles (covering 376372 cyclic labeled graphs).
+%o (Python) # relies on the fixed-point hypothesis; matches enumeration for 2 <= n <= 10
+%o from math import factorial as f, gcd
+%o def per(b):
+%o     t = 1
+%o     while pow(2, t, b) not in (1, b - 1): t += 1
+%o     return t
+%o def a(n):
+%o     comps = [(m, f(m), 1) for m in range(1, n + 1) if m != 2] + [(b, 2 * b, per(b)) for b in range(5, n + 1, 2)]
+%o     def rec(i, rem, aut, p):
+%o         if rem == 0: return f(n) // (aut * p)
+%o         if i == len(comps): return 0
+%o         s, A, q = comps[i]; tot = 0; m = 0
+%o         while m * s <= rem:
+%o             tot += rec(i + 1, rem - m * s, aut * f(m) * A**m, p * q // gcd(p, q) if m else p)
+%o             m += 1
+%o         return tot
+%o     return rec(0, n, 1, 1)
+%Y Cf. A000088 (unlabeled graphs on n nodes), A006125 (labeled graphs on n nodes), A397785 (cycles on isomorphism classes).
 %K nonn,more
-%O 1,1
-%A Nguyễn Công Thuận Huy (nguyencongthuanhuy@gmail.com), 2026
+%O 2,2
+%A _Nguyen Cong Thuan Huy_, Dec 07 2026

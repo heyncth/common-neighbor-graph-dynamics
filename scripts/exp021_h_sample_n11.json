@@ -1,0 +1,28 @@
+{
+  "n": 11,
+  "samples_requested": 5000,
+  "samples_with_cycle": 5000,
+  "seed": 20261207,
+  "quotient_period_histogram": {
+    "1": 5000
+  },
+  "labeled_period_histogram": {
+    "1": 4998,
+    "2": 2
+  },
+  "labeled_transient_histogram": {
+    "0": 188,
+    "1": 2159,
+    "2": 1764,
+    "3": 813,
+    "4": 76
+  },
+  "quotient_fixed_seen": 5000,
+  "h_violations_quotient_period_gt1": 0,
+  "nonmodel_fixed": 0,
+  "labeled_period_not_dividing_pred": 0,
+  "h_violations_detail": [],
+  "nonmodel_fixed_detail": [],
+  "period_mismatch_detail": [],
+  "note": "random labeled sample; H => quotient period 1; labeled period | pred; not a proof of H"
+}
