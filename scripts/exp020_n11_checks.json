@@ -1,0 +1,20 @@
+{
+  "n": 11,
+  "Q_model": 38,
+  "model_classes_fixed": 38,
+  "c11": {
+    "period": 5,
+    "distinct_states": 5,
+    "con^5_id": true,
+    "labeled_5_cycles": 362880,
+    "only_period5_source_n11": true
+  },
+  "period_distribution": {
+    "1": 26,
+    "2": 7,
+    "3": 4,
+    "5": 1
+  },
+  "nonmodel_fixed_in_1edge_nbhd": 0,
+  "note": "1-edge neighborhood of each of 38 class reps; full A000088(11) not run"
+}

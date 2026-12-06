@@ -1,0 +1,120 @@
+\documentclass[10pt]{article}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\usepackage[a4paper,margin=0.8in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\setlist{nosep,leftmargin=1.4em}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\newtheorem{proposition}{Proposition}
+\newcommand{\con}{\mathrm{con}}
+\newcommand{\per}{\mathrm{per}}
+\newcommand{\Aut}{\mathrm{Aut}}
+\newcommand{\contactemail}{nguyencongthuanhuy@gmail.com}
+\newcommand{\F}{\textsf{[Fact]}\ }
+\newcommand{\I}{\textsf{[Inference]}\ }
+\newcommand{\Sp}{\textsf{[Speculation]}\ }
+\newcommand{\U}{\textsf{[Unverified]}\ }
+
+\title{\vspace{-1.2cm}\textbf{Attractors of the Common-Neighbor Operator on Labeled Graphs:\\
+Exact Counts for $n=2,\dots,10$ and a Structural Reduction}}
+\author{Nguyễn Công Thuận Huy\\
+{\small THCS \& THPT Nguyễn Khuyến, Đà Nẵng, Vietnam \quad
+\texttt{\contactemail}}\\
+{\small Code and data: \url{https://github.com/heyncth/common-neighbor-graph-dynamics}}}
+\date{\small Research dossier 000003 --- preliminary summary for expert review}
+
+\begin{document}
+\maketitle
+\vspace{-0.9cm}
+
+\begin{abstract}\small
+\F For a simple graph $G$, let $\con(G)$ join $u,v$ iff they have at least one common neighbor.
+Exhaustive computation over all graphs on $n\le 10$ vertices (\texttt{geng}+BLISS for isomorphism classes) gives the number $L(n)$ of
+cycles of $\con$ on labeled graphs and the number $Q(n)$ of cycles on isomorphism classes; every quotient cycle found is a fixed point.
+\I Assuming this persists for all $n$, the attractors are disjoint unions of $K_1$, $K_a$ ($a\ge3$) and odd cycles $C_b$ ($b\ge5$), which yields an
+Euler product for $Q(n)$, an orbit--stabilizer formula for $L(n)$ and exponential generating functions by period.
+\U Whether the quotient-fixed-point property holds for all $n$ is \emph{not} proved here, and the counts have not been checked against the literature beyond abstracts.
+\end{abstract}
+
+\section{Definitions}
+All graphs are simple, undirected, loopless. $N_G(v)$ is the neighborhood of $v$.
+\textbf{Definition.} $\con(G)$ has vertex set $V(G)$ and $\{u,v\}\in E(\con(G))$ iff $|N_G(u)\cap N_G(v)|\ge1$ ($u\ne v$); adjacency of $u,v$ in $G$ is irrelevant.
+On the finite set $\mathcal G_n$ of labeled graphs on $[n]$, $\con$ is a self-map; an \emph{attractor} is a cycle of its functional graph and $L(n)$ is the number of such cycles
+(cycles, not cyclic states). $\con$ induces a self-map on isomorphism classes; $Q(n)$ is its number of cycles. Write $c_k(n)$ for the number of labeled cycles of length $k$, so that
+$L(n)=\sum_k c_k$ and the number of cyclic labeled states is $\sum_k k\,c_k=\sum_{[G]\text{ cyclic}} n!/|\Aut(G)|$.
+Trivially $\con(G_1\sqcup G_2)=\con(G_1)\sqcup\con(G_2)$.
+
+\section{Exhaustive results, $n=2,\dots,10$}
+\begin{center}\small
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+$n$ & \# graphs (A000088) & $Q(n)$ & $L(n)$ & $c_1$ & $c_2$ & $c_3$\\
+\midrule
+2 & 2 & 1 & 1 & 1 & 0 & 0\\
+3 & 4 & 2 & 2 & 2 & 0 & 0\\
+4 & 11 & 3 & 6 & 6 & 0 & 0\\
+5 & 34 & 5 & 23 & 17 & 6 & 0\\
+6 & 156 & 7 & 89 & 53 & 36 & 0\\
+7 & 1044 & 10 & 451 & 205 & 126 & 120\\
+8 & 12346 & 14 & 2503 & 871 & 672 & 960\\
+9 & 274668 & 20 & 19452 & 3876 & 4536 & 11040\\
+10 & 12005168 & 28 & 149596 & 18820 & 34776 & 96000\\
+\bottomrule
+\end{tabular}
+\end{center}
+\F All values above come from the repository's verified result files (\texttt{SHA256SUMS} 30/30); max transient $\le4$ on the quotient for $n\le10$; no cycles of length $\ge4$ occur for $n\le10$.
+\F For $n=7$ and $n=10$ the cyclic-state totals are $205+2\cdot126+3\cdot120=817$ and $18820+2\cdot34776+3\cdot96000=376372$.
+All entries were additionally recomputed from the formula of \S3 (independent script); they agree.
+
+\section{Reduction to fixed classes}
+\textbf{Hypothesis H.} Every cycle of $\con$ on isomorphism classes is a fixed point. \F True for $n\le 10$. \U Open for general $n$.
+
+\I Under H, a connected fixed component must satisfy $\con(H)\cong H$; the components found are $K_1$, $K_a$ ($a\ge3$) and $C_b$ ($b\ge5$ odd).
+$K_2$ is excluded because $\con(K_2)=2K_1$, and even cycles because $\con(C_{2k})\not\cong C_{2k}$.
+On $C_m$ ($m$ odd) with step $d$ ($\gcd(d,m)=1$), $\con$ sends step $\pm d$ to $\pm2d$, so the labeled period is
+$p(m)=\min\{t\ge1:2^t\equiv\pm1 \pmod m\}$, independent of the labeling; set $p(K_a)=1$.
+
+\begin{proposition}[host-set / orbit--stabilizer]
+Assume H and let $G=\bigsqcup_i H_i$ be a disjoint union of the components above. Then $\per(G)=\operatorname{lcm}_i p(H_i)$ and the class $[G]$ contributes exactly
+$\dfrac{n!}{|\Aut(G)|\cdot\per(G)}$ labeled cycles, all of length $\per(G)$. Hence $L(n)=\sum_{[G]} n!/(|\Aut(G)|\,\per(G))$.
+\end{proposition}
+\emph{Sketch} (\I). The labeled states in the class number $n!/|\Aut(G)|$. $\con$ fixes each $K_a$-block and multiplies the step on each cycle block by $2$ (invertible mod $b$),
+so $\con$ permutes the class and every orbit has length $\operatorname{lcm}_i p(H_i)$.
+
+\section{Generating functions}
+\I Under H, with $a_m=0$ for $m=2$, $a_m=2$ for odd $m\ge5$, $a_m=1$ otherwise,
+\[
+F(x)=\sum_{n\ge0}Q(n)x^n=\prod_{m\ge1}(1-x^m)^{-a_m}.
+\]
+\F Coefficients match $Q(2..10)$.
+For the number of labeled states on cycles of length dividing $d$ (EGF in $z$):
+\[
+\Phi_d(z)=\exp\!\Big(e^z-1-\tfrac{z^2}{2}+\sum_{\substack{b\ge5\ \mathrm{odd}\\ 2^d\equiv\pm1\ (\mathrm{mod}\ b)}}\frac{z^b}{2b}\Big),
+\]
+and $c_k=\frac1k\sum_{d\mid k}\mu(k/d)\,n![z^n]\Phi_d(z)$ gives the exact-length counts.
+\textbf{Erratum to the repository draft:} the summation condition ``$b\mid 2^{2d}-1$'' is necessary but not sufficient for composite $b$ (e.g.\ $b=15,d=2$: $15\mid 15$ but $p(15)=4$).
+The correct condition is $b\mid 2^d-1$ or $b\mid 2^d+1$. The two versions agree for all $b\le 13$, so no value for $n\le14$ is affected.
+
+\section{Predictions beyond the verified range}
+\I (From the formulas, not by enumeration.) $Q(11)=38$, $Q(12)=52$; $L(11)=1{,}316{,}373$ and $L(12)=11{,}629{,}039$.
+\I \emph{Period 5} first appears at $n=11$ through $C_{11}$ ($2^5=32\equiv-1$): $\frac{11!}{22\cdot5}=362{,}880$ labeled 5-cycles (the only source at $n=11$).
+\I \emph{Period 6} first appears at $n=12$ through $C_5\sqcup C_7$ ($\operatorname{lcm}(2,3)=6$): $\frac{12!}{10\cdot14\cdot6}=570{,}240$ labeled 6-cycles.
+\I Period 4 first requires $C_{15}$ or $C_{17}$, so none is predicted before $n=15$.
+\Sp Direct enumeration at $n=11$ ($\approx10^{9}$ classes) would be the decisive test of H and of the formulas.
+
+\section{Literature attribution}
+\U Sonntag--Teichert (2012) and related work (SBPO 2012) are cited at \emph{abstract level only}: they establish $\con(G_1\sqcup G_2)\cong\con(G_1)\sqcup\con(G_2)$,
+$\con(C_{2k+1})\cong C_{2k+1}$, and convergence of connected $G$ to $K_n$ iff $G$ is non-bipartite and not an odd cycle. Full-text edge-case checks remain open.
+Those results concern unlabeled convergence. The claimed new contribution here is the \emph{labeled} cycle count $L(n)$, the quotient count $Q(n)$,
+the period decomposition, and the generating functions. \U Neither sequence matched an OEIS entry when last checked (to be re-checked before submission).
+
+\section{Questions for faculty reviewers}
+\begin{enumerate}
+\item Is there a short proof (or a counterexample) that every graph is eventually mapped by $\con$ into a disjoint union of $K_1$, $K_a$ ($a\ge3$) and odd cycles $C_b$ ($b\ge5$), i.e.\ Hypothesis H for all $n$, including the bipartite and disconnected cases?
+\item Do the labeled counts $L(n)$ (orbit--stabilizer formula and corrected $\Phi_d$) already appear in the literature on common-neighbor / 2-step-type graph operators, and is the period analysis on odd cycles stated correctly?
+\end{enumerate}
+\end{document}

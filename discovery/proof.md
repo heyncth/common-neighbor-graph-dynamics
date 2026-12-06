@@ -246,9 +246,12 @@ Period thresholds (proven by step-doubling):
   diameter conditions?) before citing Theorem 3(b) as complete.
 - Closed form / asymptotics for L(n) = 1, 2, 6, 23, 89, 451, 2503,
   19452, 149596 (no OEIS match as of 2026-12-07). EGF via
-  Phi_d(z) = exp(e^z - 1 - z^2/2 + sum_{b | 2^{2d}-1, b odd >= 5}
+  Phi_d(z) = exp(e^z - 1 - z^2/2 + sum_{b odd >= 5, 2^d = +/- 1 (mod b)}
   z^b/(2b)) + Moebius inversion over d | ell is the candidate
   asymptotic framework (not yet proved).
+  NOTE (2026-12-07): condition 2^d = +/- 1 (mod b), NOT b | (2^{2d}-1).
+  Counterexample to old form: b=15, d=2 has 15 | (2^4-1) but p(15)=4 does not
+  divide 2. Both forms agree for b <= 13, so n <= 14 values unchanged.
 - Do transients stay O(1) as n grows? Observed max: 1,2,2,3,3,4
   (n = 2..10, both quotient and labeled within fixed classes).
 - OEIS submission: L(n) and Q(n) both ready (9 terms each);
