@@ -1,0 +1,29 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# binaries / build
+*.obj
+*.o
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ilk
+build/
+x64/
+Debug/
+Release/
+
+# caches & large regenerable inputs (not in git)
+cache/
+*.g6
+*.bin
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# local env
+.venv/
+venv/

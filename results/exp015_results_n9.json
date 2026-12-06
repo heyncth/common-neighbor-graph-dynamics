@@ -1,0 +1,4252 @@
+{
+ "counts": {
+  "1": 1,
+  "2": 2,
+  "3": 4,
+  "4": 11,
+  "5": 34,
+  "6": 156,
+  "7": 1044,
+  "8": 12346,
+  "9": 274668
+ },
+ "a000088_ok": true,
+ "n": {
+  "2": {
+   "n": 2,
+   "states": 2,
+   "num_attractors": 1,
+   "cycle_length_counts": {
+    "1": 1
+   },
+   "max_transient": 1,
+   "basin_sizes": {
+    "0": 2
+   },
+   "cycle_artifacts": [
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [],
+       "num_edges": 0,
+       "degree_sequence": [
+        0,
+        0
+       ],
+       "component_sizes": [
+        1,
+        1
+       ],
+       "diameter_max_component": 0,
+       "clique_number": 1,
+       "aut_size": 2,
+       "is_2regular_connected": false,
+       "canonical_mask": 0
+      }
+     ]
+    }
+   ],
+   "cycles_gt3": []
+  },
+  "3": {
+   "n": 3,
+   "states": 4,
+   "num_attractors": 2,
+   "cycle_length_counts": {
+    "1": 2
+   },
+   "max_transient": 2,
+   "basin_sizes": {
+    "0": 3,
+    "3": 1
+   },
+   "cycle_artifacts": [
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [],
+       "num_edges": 0,
+       "degree_sequence": [
+        0,
+        0,
+        0
+       ],
+       "component_sizes": [
+        1,
+        1,
+        1
+       ],
+       "diameter_max_component": 0,
+       "clique_number": 1,
+       "aut_size": 6,
+       "is_2regular_connected": false,
+       "canonical_mask": 0
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         2
+        ],
+        [
+         1,
+         2
+        ]
+       ],
+       "num_edges": 3,
+       "degree_sequence": [
+        2,
+        2,
+        2
+       ],
+       "component_sizes": [
+        3
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 3,
+       "aut_size": 6,
+       "is_2regular_connected": true,
+       "canonical_mask": 7
+      }
+     ]
+    }
+   ],
+   "cycles_gt3": []
+  },
+  "4": {
+   "n": 4,
+   "states": 11,
+   "num_attractors": 3,
+   "cycle_length_counts": {
+    "1": 3
+   },
+   "max_transient": 2,
+   "basin_sizes": {
+    "0": 6,
+    "7": 2,
+    "10": 3
+   },
+   "cycle_artifacts": [
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [],
+       "num_edges": 0,
+       "degree_sequence": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "component_sizes": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "diameter_max_component": 0,
+       "clique_number": 1,
+       "aut_size": 24,
+       "is_2regular_connected": false,
+       "canonical_mask": 0
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         1,
+         2
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         2,
+         3
+        ]
+       ],
+       "num_edges": 3,
+       "degree_sequence": [
+        2,
+        2,
+        2,
+        0
+       ],
+       "component_sizes": [
+        3,
+        1
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 3,
+       "aut_size": 6,
+       "is_2regular_connected": false,
+       "canonical_mask": 56
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         2
+        ],
+        [
+         0,
+         3
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         2,
+         3
+        ]
+       ],
+       "num_edges": 6,
+       "degree_sequence": [
+        3,
+        3,
+        3,
+        3
+       ],
+       "component_sizes": [
+        4
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 4,
+       "aut_size": 24,
+       "is_2regular_connected": false,
+       "canonical_mask": 63
+      }
+     ]
+    }
+   ],
+   "cycles_gt3": []
+  },
+  "5": {
+   "n": 5,
+   "states": 34,
+   "num_attractors": 5,
+   "cycle_length_counts": {
+    "1": 5
+   },
+   "max_transient": 3,
+   "basin_sizes": {
+    "0": 8,
+    "9": 1,
+    "17": 6,
+    "29": 4,
+    "33": 15
+   },
+   "cycle_artifacts": [
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [],
+       "num_edges": 0,
+       "degree_sequence": [
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "component_sizes": [
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "diameter_max_component": 0,
+       "clique_number": 1,
+       "aut_size": 120,
+       "is_2regular_connected": false,
+       "canonical_mask": 0
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         2
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         3,
+         4
+        ]
+       ],
+       "num_edges": 5,
+       "degree_sequence": [
+        2,
+        2,
+        2,
+        2,
+        2
+       ],
+       "component_sizes": [
+        5
+       ],
+       "diameter_max_component": 2,
+       "clique_number": 2,
+       "aut_size": 10,
+       "is_2regular_connected": true,
+       "canonical_mask": 803
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         2,
+         3
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         3,
+         4
+        ]
+       ],
+       "num_edges": 3,
+       "degree_sequence": [
+        2,
+        2,
+        2,
+        0,
+        0
+       ],
+       "component_sizes": [
+        3,
+        1,
+        1
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 3,
+       "aut_size": 12,
+       "is_2regular_connected": false,
+       "canonical_mask": 896
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         1,
+         2
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         1,
+         4
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         3,
+         4
+        ]
+       ],
+       "num_edges": 6,
+       "degree_sequence": [
+        3,
+        3,
+        3,
+        3,
+        0
+       ],
+       "component_sizes": [
+        4,
+        1
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 4,
+       "aut_size": 24,
+       "is_2regular_connected": false,
+       "canonical_mask": 1008
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         2
+        ],
+        [
+         0,
+         3
+        ],
+        [
+         0,
+         4
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         1,
+         4
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         3,
+         4
+        ]
+       ],
+       "num_edges": 10,
+       "degree_sequence": [
+        4,
+        4,
+        4,
+        4,
+        4
+       ],
+       "component_sizes": [
+        5
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 5,
+       "aut_size": 120,
+       "is_2regular_connected": false,
+       "canonical_mask": 1023
+      }
+     ]
+    }
+   ],
+   "cycles_gt3": []
+  },
+  "6": {
+   "n": 6,
+   "states": 156,
+   "num_attractors": 7,
+   "cycle_length_counts": {
+    "1": 7
+   },
+   "max_transient": 3,
+   "basin_sizes": {
+    "0": 13,
+    "35": 1,
+    "74": 10,
+    "76": 8,
+    "126": 13,
+    "150": 16,
+    "155": 95
+   },
+   "cycle_artifacts": [
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [],
+       "num_edges": 0,
+       "degree_sequence": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "component_sizes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "diameter_max_component": 0,
+       "clique_number": 1,
+       "aut_size": 720,
+       "is_2regular_connected": false,
+       "canonical_mask": 0
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         1,
+         2
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         4,
+         5
+        ]
+       ],
+       "num_edges": 5,
+       "degree_sequence": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        0
+       ],
+       "component_sizes": [
+        5,
+        1
+       ],
+       "diameter_max_component": 2,
+       "clique_number": 2,
+       "aut_size": 10,
+       "is_2regular_connected": false,
+       "canonical_mask": 25696
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         3,
+         4
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         4,
+         5
+        ]
+       ],
+       "num_edges": 3,
+       "degree_sequence": [
+        2,
+        2,
+        2,
+        0,
+        0,
+        0
+       ],
+       "component_sizes": [
+        3,
+        1,
+        1,
+        1
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 3,
+       "aut_size": 36,
+       "is_2regular_connected": false,
+       "canonical_mask": 28672
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         2
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         4,
+         5
+        ]
+       ],
+       "num_edges": 6,
+       "degree_sequence": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+       ],
+       "component_sizes": [
+        3,
+        3
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 3,
+       "aut_size": 72,
+       "is_2regular_connected": false,
+       "canonical_mask": 28707
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         2,
+         3
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         4,
+         5
+        ]
+       ],
+       "num_edges": 6,
+       "degree_sequence": [
+        3,
+        3,
+        3,
+        3,
+        0,
+        0
+       ],
+       "component_sizes": [
+        4,
+        1,
+        1
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 4,
+       "aut_size": 48,
+       "is_2regular_connected": false,
+       "canonical_mask": 32256
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         1,
+         2
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         1,
+         4
+        ],
+        [
+         1,
+         5
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         4,
+         5
+        ]
+       ],
+       "num_edges": 10,
+       "degree_sequence": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        0
+       ],
+       "component_sizes": [
+        5,
+        1
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 5,
+       "aut_size": 120,
+       "is_2regular_connected": false,
+       "canonical_mask": 32736
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         2
+        ],
+        [
+         0,
+         3
+        ],
+        [
+         0,
+         4
+        ],
+        [
+         0,
+         5
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         1,
+         4
+        ],
+        [
+         1,
+         5
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         4,
+         5
+        ]
+       ],
+       "num_edges": 15,
+       "degree_sequence": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+       ],
+       "component_sizes": [
+        6
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 6,
+       "aut_size": 720,
+       "is_2regular_connected": false,
+       "canonical_mask": 32767
+      }
+     ]
+    }
+   ],
+   "cycles_gt3": []
+  },
+  "7": {
+   "n": 7,
+   "states": 1044,
+   "num_attractors": 10,
+   "cycle_length_counts": {
+    "1": 10
+   },
+   "max_transient": 4,
+   "basin_sizes": {
+    "0": 18,
+    "240": 1,
+    "242": 2,
+    "456": 17,
+    "460": 10,
+    "823": 25,
+    "826": 27,
+    "995": 40,
+    "1037": 96,
+    "1043": 808
+   },
+   "cycle_artifacts": [
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [],
+       "num_edges": 0,
+       "degree_sequence": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "component_sizes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "diameter_max_component": 0,
+       "clique_number": 1,
+       "aut_size": 5040,
+       "is_2regular_connected": false,
+       "canonical_mask": 0
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         2
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         4,
+         6
+        ],
+        [
+         5,
+         6
+        ]
+       ],
+       "num_edges": 7,
+       "degree_sequence": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+       ],
+       "component_sizes": [
+        7
+       ],
+       "diameter_max_component": 3,
+       "clique_number": 2,
+       "aut_size": 14,
+       "is_2regular_connected": true,
+       "canonical_mask": 1642627
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         2,
+         3
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         4,
+         6
+        ],
+        [
+         5,
+         6
+        ]
+       ],
+       "num_edges": 5,
+       "degree_sequence": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0
+       ],
+       "component_sizes": [
+        5,
+        1,
+        1
+       ],
+       "diameter_max_component": 2,
+       "clique_number": 2,
+       "aut_size": 20,
+       "is_2regular_connected": false,
+       "canonical_mask": 1644544
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         4,
+         5
+        ],
+        [
+         4,
+         6
+        ],
+        [
+         5,
+         6
+        ]
+       ],
+       "num_edges": 3,
+       "degree_sequence": [
+        2,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+       ],
+       "component_sizes": [
+        3,
+        1,
+        1,
+        1,
+        1
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 3,
+       "aut_size": 144,
+       "is_2regular_connected": false,
+       "canonical_mask": 1835008
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         1,
+         2
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         4,
+         6
+        ],
+        [
+         5,
+         6
+        ]
+       ],
+       "num_edges": 6,
+       "degree_sequence": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0
+       ],
+       "component_sizes": [
+        3,
+        3,
+        1
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 3,
+       "aut_size": 72,
+       "is_2regular_connected": false,
+       "canonical_mask": 1837248
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         3,
+         4
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         3,
+         6
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         4,
+         6
+        ],
+        [
+         5,
+         6
+        ]
+       ],
+       "num_edges": 6,
+       "degree_sequence": [
+        3,
+        3,
+        3,
+        3,
+        0,
+        0,
+        0
+       ],
+       "component_sizes": [
+        4,
+        1,
+        1,
+        1
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 4,
+       "aut_size": 144,
+       "is_2regular_connected": false,
+       "canonical_mask": 2064384
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         2
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         3,
+         6
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         4,
+         6
+        ],
+        [
+         5,
+         6
+        ]
+       ],
+       "num_edges": 9,
+       "degree_sequence": [
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2
+       ],
+       "component_sizes": [
+        4,
+        3
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 4,
+       "aut_size": 144,
+       "is_2regular_connected": false,
+       "canonical_mask": 2064451
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         2,
+         3
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         6
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         3,
+         6
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         4,
+         6
+        ],
+        [
+         5,
+         6
+        ]
+       ],
+       "num_edges": 10,
+       "degree_sequence": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        0,
+        0
+       ],
+       "component_sizes": [
+        5,
+        1,
+        1
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 5,
+       "aut_size": 240,
+       "is_2regular_connected": false,
+       "canonical_mask": 2095104
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         1,
+         2
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         1,
+         4
+        ],
+        [
+         1,
+         5
+        ],
+        [
+         1,
+         6
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         6
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         3,
+         6
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         4,
+         6
+        ],
+        [
+         5,
+         6
+        ]
+       ],
+       "num_edges": 15,
+       "degree_sequence": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        0
+       ],
+       "component_sizes": [
+        6,
+        1
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 6,
+       "aut_size": 720,
+       "is_2regular_connected": false,
+       "canonical_mask": 2097088
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         2
+        ],
+        [
+         0,
+         3
+        ],
+        [
+         0,
+         4
+        ],
+        [
+         0,
+         5
+        ],
+        [
+         0,
+         6
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         1,
+         4
+        ],
+        [
+         1,
+         5
+        ],
+        [
+         1,
+         6
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         6
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         3,
+         6
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         4,
+         6
+        ],
+        [
+         5,
+         6
+        ]
+       ],
+       "num_edges": 21,
+       "degree_sequence": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+       ],
+       "component_sizes": [
+        7
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 7,
+       "aut_size": 5040,
+       "is_2regular_connected": false,
+       "canonical_mask": 2097151
+      }
+     ]
+    }
+   ],
+   "cycles_gt3": []
+  },
+  "8": {
+   "n": 8,
+   "states": 12346,
+   "num_attractors": 14,
+   "cycle_length_counts": {
+    "1": 14
+   },
+   "max_transient": 4,
+   "basin_sizes": {
+    "0": 29,
+    "2793": 1,
+    "2798": 3,
+    "5095": 27,
+    "5098": 1,
+    "5101": 22,
+    "9481": 44,
+    "9487": 34,
+    "9488": 91,
+    "11763": 75,
+    "11766": 72,
+    "12270": 203,
+    "12338": 809,
+    "12345": 10935
+   },
+   "cycle_artifacts": [
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [],
+       "num_edges": 0,
+       "degree_sequence": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "component_sizes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "diameter_max_component": 0,
+       "clique_number": 1,
+       "aut_size": 40320,
+       "is_2regular_connected": false,
+       "canonical_mask": 0
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         1,
+         2
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         4,
+         6
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         6,
+         7
+        ]
+       ],
+       "num_edges": 7,
+       "degree_sequence": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0
+       ],
+       "component_sizes": [
+        7,
+        1
+       ],
+       "diameter_max_component": 3,
+       "clique_number": 2,
+       "aut_size": 14,
+       "is_2regular_connected": false,
+       "canonical_mask": 210256256
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         3,
+         4
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         4,
+         6
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         6,
+         7
+        ]
+       ],
+       "num_edges": 5,
+       "degree_sequence": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0,
+        0
+       ],
+       "component_sizes": [
+        5,
+        1,
+        1,
+        1
+       ],
+       "diameter_max_component": 2,
+       "clique_number": 2,
+       "aut_size": 60,
+       "is_2regular_connected": false,
+       "canonical_mask": 210501632
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         5,
+         6
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         6,
+         7
+        ]
+       ],
+       "num_edges": 3,
+       "degree_sequence": [
+        2,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "component_sizes": [
+        3,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 3,
+       "aut_size": 720,
+       "is_2regular_connected": false,
+       "canonical_mask": 234881024
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         2
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         5,
+         6
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         6,
+         7
+        ]
+       ],
+       "num_edges": 8,
+       "degree_sequence": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+       ],
+       "component_sizes": [
+        5,
+        3
+       ],
+       "diameter_max_component": 2,
+       "clique_number": 3,
+       "aut_size": 60,
+       "is_2regular_connected": false,
+       "canonical_mask": 235159811
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         2,
+         3
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         5,
+         6
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         6,
+         7
+        ]
+       ],
+       "num_edges": 6,
+       "degree_sequence": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0
+       ],
+       "component_sizes": [
+        3,
+        3,
+        1,
+        1
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 3,
+       "aut_size": 144,
+       "is_2regular_connected": false,
+       "canonical_mask": 235167744
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         4,
+         5
+        ],
+        [
+         4,
+         6
+        ],
+        [
+         4,
+         7
+        ],
+        [
+         5,
+         6
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         6,
+         7
+        ]
+       ],
+       "num_edges": 6,
+       "degree_sequence": [
+        3,
+        3,
+        3,
+        3,
+        0,
+        0,
+        0,
+        0
+       ],
+       "component_sizes": [
+        4,
+        1,
+        1,
+        1,
+        1
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 4,
+       "aut_size": 576,
+       "is_2regular_connected": false,
+       "canonical_mask": 264241152
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         1,
+         2
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         4,
+         6
+        ],
+        [
+         4,
+         7
+        ],
+        [
+         5,
+         6
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         6,
+         7
+        ]
+       ],
+       "num_edges": 9,
+       "degree_sequence": [
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        0
+       ],
+       "component_sizes": [
+        4,
+        3,
+        1
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 4,
+       "aut_size": 144,
+       "is_2regular_connected": false,
+       "canonical_mask": 264249728
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         2
+        ],
+        [
+         0,
+         3
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         4,
+         6
+        ],
+        [
+         4,
+         7
+        ],
+        [
+         5,
+         6
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         6,
+         7
+        ]
+       ],
+       "num_edges": 12,
+       "degree_sequence": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+       ],
+       "component_sizes": [
+        4,
+        4
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 4,
+       "aut_size": 1152,
+       "is_2regular_connected": false,
+       "canonical_mask": 264249735
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         3,
+         4
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         3,
+         6
+        ],
+        [
+         3,
+         7
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         4,
+         6
+        ],
+        [
+         4,
+         7
+        ],
+        [
+         5,
+         6
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         6,
+         7
+        ]
+       ],
+       "num_edges": 10,
+       "degree_sequence": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        0,
+        0,
+        0
+       ],
+       "component_sizes": [
+        5,
+        1,
+        1,
+        1
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 5,
+       "aut_size": 720,
+       "is_2regular_connected": false,
+       "canonical_mask": 268173312
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         2
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         3,
+         6
+        ],
+        [
+         3,
+         7
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         4,
+         6
+        ],
+        [
+         4,
+         7
+        ],
+        [
+         5,
+         6
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         6,
+         7
+        ]
+       ],
+       "num_edges": 13,
+       "degree_sequence": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2
+       ],
+       "component_sizes": [
+        5,
+        3
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 5,
+       "aut_size": 720,
+       "is_2regular_connected": false,
+       "canonical_mask": 268173443
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         2,
+         3
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         6
+        ],
+        [
+         2,
+         7
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         3,
+         6
+        ],
+        [
+         3,
+         7
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         4,
+         6
+        ],
+        [
+         4,
+         7
+        ],
+        [
+         5,
+         6
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         6,
+         7
+        ]
+       ],
+       "num_edges": 15,
+       "degree_sequence": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        0,
+        0
+       ],
+       "component_sizes": [
+        6,
+        1,
+        1
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 6,
+       "aut_size": 1440,
+       "is_2regular_connected": false,
+       "canonical_mask": 268427264
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         1,
+         2
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         1,
+         4
+        ],
+        [
+         1,
+         5
+        ],
+        [
+         1,
+         6
+        ],
+        [
+         1,
+         7
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         6
+        ],
+        [
+         2,
+         7
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         3,
+         6
+        ],
+        [
+         3,
+         7
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         4,
+         6
+        ],
+        [
+         4,
+         7
+        ],
+        [
+         5,
+         6
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         6,
+         7
+        ]
+       ],
+       "num_edges": 21,
+       "degree_sequence": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        0
+       ],
+       "component_sizes": [
+        7,
+        1
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 7,
+       "aut_size": 5040,
+       "is_2regular_connected": false,
+       "canonical_mask": 268435328
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         2
+        ],
+        [
+         0,
+         3
+        ],
+        [
+         0,
+         4
+        ],
+        [
+         0,
+         5
+        ],
+        [
+         0,
+         6
+        ],
+        [
+         0,
+         7
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         1,
+         4
+        ],
+        [
+         1,
+         5
+        ],
+        [
+         1,
+         6
+        ],
+        [
+         1,
+         7
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         6
+        ],
+        [
+         2,
+         7
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         3,
+         6
+        ],
+        [
+         3,
+         7
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         4,
+         6
+        ],
+        [
+         4,
+         7
+        ],
+        [
+         5,
+         6
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         6,
+         7
+        ]
+       ],
+       "num_edges": 28,
+       "degree_sequence": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+       ],
+       "component_sizes": [
+        8
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 8,
+       "aut_size": 40320,
+       "is_2regular_connected": false,
+       "canonical_mask": 268435455
+      }
+     ]
+    }
+   ],
+   "cycles_gt3": []
+  },
+  "9": {
+   "n": 9,
+   "states": 274668,
+   "num_attractors": 20,
+   "cycle_length_counts": {
+    "1": 20
+   },
+   "max_transient": 4,
+   "basin_sizes": {
+    "0": 39,
+    "57711": 1,
+    "57713": 2,
+    "57758": 6,
+    "105545": 45,
+    "105558": 2,
+    "105566": 37,
+    "105568": 8,
+    "206471": 67,
+    "206479": 3,
+    "206484": 78,
+    "206487": 95,
+    "261146": 147,
+    "261153": 97,
+    "261156": 574,
+    "273250": 337,
+    "273253": 212,
+    "274557": 1633,
+    "274659": 10936,
+    "274667": 260349
+   },
+   "cycle_artifacts": [
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [],
+       "num_edges": 0,
+       "degree_sequence": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "component_sizes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "diameter_max_component": 0,
+       "clique_number": 1,
+       "aut_size": 362880,
+       "is_2regular_connected": false,
+       "canonical_mask": 0
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         2
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         4,
+         6
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         6,
+         8
+        ],
+        [
+         7,
+         8
+        ]
+       ],
+       "num_edges": 9,
+       "degree_sequence": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+       ],
+       "component_sizes": [
+        9
+       ],
+       "diameter_max_component": 4,
+       "clique_number": 2,
+       "aut_size": 18,
+       "is_2regular_connected": true,
+       "canonical_mask": 53825569283
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         2,
+         3
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         4,
+         6
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         6,
+         8
+        ],
+        [
+         7,
+         8
+        ]
+       ],
+       "num_edges": 7,
+       "degree_sequence": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0
+       ],
+       "component_sizes": [
+        7,
+        1,
+        1
+       ],
+       "diameter_max_component": 3,
+       "clique_number": 2,
+       "aut_size": 28,
+       "is_2regular_connected": false,
+       "canonical_mask": 53825601536
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         4,
+         5
+        ],
+        [
+         4,
+         6
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         6,
+         8
+        ],
+        [
+         7,
+         8
+        ]
+       ],
+       "num_edges": 5,
+       "degree_sequence": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+       ],
+       "component_sizes": [
+        5,
+        1,
+        1,
+        1,
+        1
+       ],
+       "diameter_max_component": 2,
+       "clique_number": 2,
+       "aut_size": 240,
+       "is_2regular_connected": false,
+       "canonical_mask": 53888417792
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         6,
+         7
+        ],
+        [
+         6,
+         8
+        ],
+        [
+         7,
+         8
+        ]
+       ],
+       "num_edges": 3,
+       "degree_sequence": [
+        2,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "component_sizes": [
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 3,
+       "aut_size": 4320,
+       "is_2regular_connected": false,
+       "canonical_mask": 60129542144
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         1,
+         2
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         6,
+         7
+        ],
+        [
+         6,
+         8
+        ],
+        [
+         7,
+         8
+        ]
+       ],
+       "num_edges": 8,
+       "degree_sequence": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0
+       ],
+       "component_sizes": [
+        5,
+        3,
+        1
+       ],
+       "diameter_max_component": 2,
+       "clique_number": 3,
+       "aut_size": 60,
+       "is_2regular_connected": false,
+       "canonical_mask": 60200911616
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         3,
+         4
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         6,
+         7
+        ],
+        [
+         6,
+         8
+        ],
+        [
+         7,
+         8
+        ]
+       ],
+       "num_edges": 6,
+       "degree_sequence": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0,
+        0
+       ],
+       "component_sizes": [
+        3,
+        3,
+        1,
+        1,
+        1
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 3,
+       "aut_size": 432,
+       "is_2regular_connected": false,
+       "canonical_mask": 60202942464
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         2
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         6,
+         7
+        ],
+        [
+         6,
+         8
+        ],
+        [
+         7,
+         8
+        ]
+       ],
+       "num_edges": 9,
+       "degree_sequence": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+       ],
+       "component_sizes": [
+        3,
+        3,
+        3
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 3,
+       "aut_size": 1296,
+       "is_2regular_connected": false,
+       "canonical_mask": 60202942723
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         5,
+         6
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         5,
+         8
+        ],
+        [
+         6,
+         7
+        ],
+        [
+         6,
+         8
+        ],
+        [
+         7,
+         8
+        ]
+       ],
+       "num_edges": 6,
+       "degree_sequence": [
+        3,
+        3,
+        3,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       "component_sizes": [
+        4,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 4,
+       "aut_size": 2880,
+       "is_2regular_connected": false,
+       "canonical_mask": 67645734912
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         2
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         5,
+         6
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         5,
+         8
+        ],
+        [
+         6,
+         7
+        ],
+        [
+         6,
+         8
+        ],
+        [
+         7,
+         8
+        ]
+       ],
+       "num_edges": 11,
+       "degree_sequence": [
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2
+       ],
+       "component_sizes": [
+        5,
+        4
+       ],
+       "diameter_max_component": 2,
+       "clique_number": 4,
+       "aut_size": 240,
+       "is_2regular_connected": false,
+       "canonical_mask": 67647898115
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         2,
+         3
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         5,
+         6
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         5,
+         8
+        ],
+        [
+         6,
+         7
+        ],
+        [
+         6,
+         8
+        ],
+        [
+         7,
+         8
+        ]
+       ],
+       "num_edges": 9,
+       "degree_sequence": [
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        0,
+        0
+       ],
+       "component_sizes": [
+        4,
+        3,
+        1,
+        1
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 4,
+       "aut_size": 288,
+       "is_2regular_connected": false,
+       "canonical_mask": 67647930368
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         1,
+         2
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         1,
+         4
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         5,
+         6
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         5,
+         8
+        ],
+        [
+         6,
+         7
+        ],
+        [
+         6,
+         8
+        ],
+        [
+         7,
+         8
+        ]
+       ],
+       "num_edges": 12,
+       "degree_sequence": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        0
+       ],
+       "component_sizes": [
+        4,
+        4,
+        1
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 4,
+       "aut_size": 1152,
+       "is_2regular_connected": false,
+       "canonical_mask": 67647932160
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         4,
+         5
+        ],
+        [
+         4,
+         6
+        ],
+        [
+         4,
+         7
+        ],
+        [
+         4,
+         8
+        ],
+        [
+         5,
+         6
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         5,
+         8
+        ],
+        [
+         6,
+         7
+        ],
+        [
+         6,
+         8
+        ],
+        [
+         7,
+         8
+        ]
+       ],
+       "num_edges": 10,
+       "degree_sequence": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        0,
+        0,
+        0,
+        0
+       ],
+       "component_sizes": [
+        5,
+        1,
+        1,
+        1,
+        1
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 5,
+       "aut_size": 2880,
+       "is_2regular_connected": false,
+       "canonical_mask": 68652367872
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         1,
+         2
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         4,
+         6
+        ],
+        [
+         4,
+         7
+        ],
+        [
+         4,
+         8
+        ],
+        [
+         5,
+         6
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         5,
+         8
+        ],
+        [
+         6,
+         7
+        ],
+        [
+         6,
+         8
+        ],
+        [
+         7,
+         8
+        ]
+       ],
+       "num_edges": 13,
+       "degree_sequence": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2,
+        0
+       ],
+       "component_sizes": [
+        5,
+        3,
+        1
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 5,
+       "aut_size": 720,
+       "is_2regular_connected": false,
+       "canonical_mask": 68652401408
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         2
+        ],
+        [
+         0,
+         3
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         4,
+         6
+        ],
+        [
+         4,
+         7
+        ],
+        [
+         4,
+         8
+        ],
+        [
+         5,
+         6
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         5,
+         8
+        ],
+        [
+         6,
+         7
+        ],
+        [
+         6,
+         8
+        ],
+        [
+         7,
+         8
+        ]
+       ],
+       "num_edges": 16,
+       "degree_sequence": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3
+       ],
+       "component_sizes": [
+        5,
+        4
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 5,
+       "aut_size": 2880,
+       "is_2regular_connected": false,
+       "canonical_mask": 68652401415
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         3,
+         4
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         3,
+         6
+        ],
+        [
+         3,
+         7
+        ],
+        [
+         3,
+         8
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         4,
+         6
+        ],
+        [
+         4,
+         7
+        ],
+        [
+         4,
+         8
+        ],
+        [
+         5,
+         6
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         5,
+         8
+        ],
+        [
+         6,
+         7
+        ],
+        [
+         6,
+         8
+        ],
+        [
+         7,
+         8
+        ]
+       ],
+       "num_edges": 15,
+       "degree_sequence": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        0,
+        0,
+        0
+       ],
+       "component_sizes": [
+        6,
+        1,
+        1,
+        1
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 6,
+       "aut_size": 4320,
+       "is_2regular_connected": false,
+       "canonical_mask": 68717379584
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         2
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         3,
+         6
+        ],
+        [
+         3,
+         7
+        ],
+        [
+         3,
+         8
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         4,
+         6
+        ],
+        [
+         4,
+         7
+        ],
+        [
+         4,
+         8
+        ],
+        [
+         5,
+         6
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         5,
+         8
+        ],
+        [
+         6,
+         7
+        ],
+        [
+         6,
+         8
+        ],
+        [
+         7,
+         8
+        ]
+       ],
+       "num_edges": 18,
+       "degree_sequence": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        2,
+        2,
+        2
+       ],
+       "component_sizes": [
+        6,
+        3
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 6,
+       "aut_size": 4320,
+       "is_2regular_connected": false,
+       "canonical_mask": 68717379843
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         2,
+         3
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         6
+        ],
+        [
+         2,
+         7
+        ],
+        [
+         2,
+         8
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         3,
+         6
+        ],
+        [
+         3,
+         7
+        ],
+        [
+         3,
+         8
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         4,
+         6
+        ],
+        [
+         4,
+         7
+        ],
+        [
+         4,
+         8
+        ],
+        [
+         5,
+         6
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         5,
+         8
+        ],
+        [
+         6,
+         7
+        ],
+        [
+         6,
+         8
+        ],
+        [
+         7,
+         8
+        ]
+       ],
+       "num_edges": 21,
+       "degree_sequence": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        0,
+        0
+       ],
+       "component_sizes": [
+        7,
+        1,
+        1
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 7,
+       "aut_size": 10080,
+       "is_2regular_connected": false,
+       "canonical_mask": 68719443968
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         1,
+         2
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         1,
+         4
+        ],
+        [
+         1,
+         5
+        ],
+        [
+         1,
+         6
+        ],
+        [
+         1,
+         7
+        ],
+        [
+         1,
+         8
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         6
+        ],
+        [
+         2,
+         7
+        ],
+        [
+         2,
+         8
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         3,
+         6
+        ],
+        [
+         3,
+         7
+        ],
+        [
+         3,
+         8
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         4,
+         6
+        ],
+        [
+         4,
+         7
+        ],
+        [
+         4,
+         8
+        ],
+        [
+         5,
+         6
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         5,
+         8
+        ],
+        [
+         6,
+         7
+        ],
+        [
+         6,
+         8
+        ],
+        [
+         7,
+         8
+        ]
+       ],
+       "num_edges": 28,
+       "degree_sequence": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        0
+       ],
+       "component_sizes": [
+        8,
+        1
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 8,
+       "aut_size": 40320,
+       "is_2regular_connected": false,
+       "canonical_mask": 68719476480
+      }
+     ]
+    },
+    {
+     "cycle_len": 1,
+     "states": [
+      {
+       "edges": [
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         2
+        ],
+        [
+         0,
+         3
+        ],
+        [
+         0,
+         4
+        ],
+        [
+         0,
+         5
+        ],
+        [
+         0,
+         6
+        ],
+        [
+         0,
+         7
+        ],
+        [
+         0,
+         8
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         1,
+         4
+        ],
+        [
+         1,
+         5
+        ],
+        [
+         1,
+         6
+        ],
+        [
+         1,
+         7
+        ],
+        [
+         1,
+         8
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         6
+        ],
+        [
+         2,
+         7
+        ],
+        [
+         2,
+         8
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         3,
+         6
+        ],
+        [
+         3,
+         7
+        ],
+        [
+         3,
+         8
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         4,
+         6
+        ],
+        [
+         4,
+         7
+        ],
+        [
+         4,
+         8
+        ],
+        [
+         5,
+         6
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         5,
+         8
+        ],
+        [
+         6,
+         7
+        ],
+        [
+         6,
+         8
+        ],
+        [
+         7,
+         8
+        ]
+       ],
+       "num_edges": 36,
+       "degree_sequence": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+       ],
+       "component_sizes": [
+        9
+       ],
+       "diameter_max_component": 1,
+       "clique_number": 9,
+       "aut_size": 362880,
+       "is_2regular_connected": false,
+       "canonical_mask": 68719476735
+      }
+     ]
+    }
+   ],
+   "cycles_gt3": []
+  }
+ },
+ "phase2_labeled": {
+  "9": {
+   "fixed_classes": 20,
+   "class_sizes": {
+    "0": 1,
+    "53825569283": 20160,
+    "53825601536": 12960,
+    "53888417792": 1512,
+    "60129542144": 84,
+    "60200911616": 6048,
+    "60202942464": 840,
+    "60202942723": 280,
+    "67645734912": 126,
+    "67647898115": 1512,
+    "67647930368": 1260,
+    "67647932160": 315,
+    "68652367872": 126,
+    "68652401408": 504,
+    "68652401415": 126,
+    "68717379584": 84,
+    "68717379843": 84,
+    "68719443968": 36,
+    "68719476480": 9,
+    "68719476735": 1
+   },
+   "total_labeled_graphs_in_fixed_classes": 46068,
+   "sum_class_sizes_check": true,
+   "num_labeled_attractors": 19452,
+   "labeled_cycle_length_counts": {
+    "1": 3876,
+    "2": 4536,
+    "3": 11040
+   },
+   "max_labeled_period": 3,
+   "transient_graphs_within_classes": 0,
+   "cycle_family": {
+    "all_hamiltonian": 6720,
+    "other": 12732
+   },
+   "all_hamiltonian_by_len": {
+    "1": 0,
+    "3": 6720,
+    "2": 0
+   },
+   "labeled_cycles_gt3": [],
+   "three_cycles": 11040,
+   "orbit_size_of_first_triple_under_Sn": 4320,
+   "all_3cycle_triples_single_Sn_orbit": false,
+   "all_3cycle_states_hamiltonian": false
+  }
+ },
+ "conjecture_cycles_le3": true,
+ "labeled_cycles_gt3_found": false,
+ "wall_seconds": 336.7
+}

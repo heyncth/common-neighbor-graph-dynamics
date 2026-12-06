@@ -1,0 +1,585 @@
+{
+ "n": 9,
+ "classes": [
+  {
+   "mask": 0,
+   "class_size": 1,
+   "E": 0,
+   "deg": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "comps": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "aut": 362880,
+   "cycles": {
+    "1": 1
+   },
+   "n_attractors": 1,
+   "max_period": 1,
+   "transients": 0
+  },
+  {
+   "mask": 53825569283,
+   "class_size": 20160,
+   "E": 9,
+   "deg": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "comps": [
+    9
+   ],
+   "aut": 18,
+   "cycles": {
+    "3": 6720
+   },
+   "n_attractors": 6720,
+   "max_period": 3,
+   "transients": 0
+  },
+  {
+   "mask": 53825601536,
+   "class_size": 12960,
+   "E": 7,
+   "deg": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    0,
+    0
+   ],
+   "comps": [
+    7,
+    1,
+    1
+   ],
+   "aut": 28,
+   "cycles": {
+    "3": 4320
+   },
+   "n_attractors": 4320,
+   "max_period": 3,
+   "transients": 0
+  },
+  {
+   "mask": 53888417792,
+   "class_size": 1512,
+   "E": 5,
+   "deg": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+   ],
+   "comps": [
+    5,
+    1,
+    1,
+    1,
+    1
+   ],
+   "aut": 240,
+   "cycles": {
+    "2": 756
+   },
+   "n_attractors": 756,
+   "max_period": 2,
+   "transients": 0
+  },
+  {
+   "mask": 60129542144,
+   "class_size": 84,
+   "E": 3,
+   "deg": [
+    2,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "comps": [
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "aut": 4320,
+   "cycles": {
+    "1": 84
+   },
+   "n_attractors": 84,
+   "max_period": 1,
+   "transients": 0
+  },
+  {
+   "mask": 60200911616,
+   "class_size": 6048,
+   "E": 8,
+   "deg": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    0
+   ],
+   "comps": [
+    5,
+    3,
+    1
+   ],
+   "aut": 60,
+   "cycles": {
+    "2": 3024
+   },
+   "n_attractors": 3024,
+   "max_period": 2,
+   "transients": 0
+  },
+  {
+   "mask": 60202942464,
+   "class_size": 840,
+   "E": 6,
+   "deg": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    0,
+    0,
+    0
+   ],
+   "comps": [
+    3,
+    3,
+    1,
+    1,
+    1
+   ],
+   "aut": 432,
+   "cycles": {
+    "1": 840
+   },
+   "n_attractors": 840,
+   "max_period": 1,
+   "transients": 0
+  },
+  {
+   "mask": 60202942723,
+   "class_size": 280,
+   "E": 9,
+   "deg": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "comps": [
+    3,
+    3,
+    3
+   ],
+   "aut": 1296,
+   "cycles": {
+    "1": 280
+   },
+   "n_attractors": 280,
+   "max_period": 1,
+   "transients": 0
+  },
+  {
+   "mask": 67645734912,
+   "class_size": 126,
+   "E": 6,
+   "deg": [
+    3,
+    3,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "comps": [
+    4,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "aut": 2880,
+   "cycles": {
+    "1": 126
+   },
+   "n_attractors": 126,
+   "max_period": 1,
+   "transients": 0
+  },
+  {
+   "mask": 67647898115,
+   "class_size": 1512,
+   "E": 11,
+   "deg": [
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "comps": [
+    5,
+    4
+   ],
+   "aut": 240,
+   "cycles": {
+    "2": 756
+   },
+   "n_attractors": 756,
+   "max_period": 2,
+   "transients": 0
+  },
+  {
+   "mask": 67647930368,
+   "class_size": 1260,
+   "E": 9,
+   "deg": [
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    0,
+    0
+   ],
+   "comps": [
+    4,
+    3,
+    1,
+    1
+   ],
+   "aut": 288,
+   "cycles": {
+    "1": 1260
+   },
+   "n_attractors": 1260,
+   "max_period": 1,
+   "transients": 0
+  },
+  {
+   "mask": 67647932160,
+   "class_size": 315,
+   "E": 12,
+   "deg": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    0
+   ],
+   "comps": [
+    4,
+    4,
+    1
+   ],
+   "aut": 1152,
+   "cycles": {
+    "1": 315
+   },
+   "n_attractors": 315,
+   "max_period": 1,
+   "transients": 0
+  },
+  {
+   "mask": 68652367872,
+   "class_size": 126,
+   "E": 10,
+   "deg": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    0,
+    0,
+    0,
+    0
+   ],
+   "comps": [
+    5,
+    1,
+    1,
+    1,
+    1
+   ],
+   "aut": 2880,
+   "cycles": {
+    "1": 126
+   },
+   "n_attractors": 126,
+   "max_period": 1,
+   "transients": 0
+  },
+  {
+   "mask": 68652401408,
+   "class_size": 504,
+   "E": 13,
+   "deg": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    2,
+    2,
+    2,
+    0
+   ],
+   "comps": [
+    5,
+    3,
+    1
+   ],
+   "aut": 720,
+   "cycles": {
+    "1": 504
+   },
+   "n_attractors": 504,
+   "max_period": 1,
+   "transients": 0
+  },
+  {
+   "mask": 68652401415,
+   "class_size": 126,
+   "E": 16,
+   "deg": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    3
+   ],
+   "comps": [
+    5,
+    4
+   ],
+   "aut": 2880,
+   "cycles": {
+    "1": 126
+   },
+   "n_attractors": 126,
+   "max_period": 1,
+   "transients": 0
+  },
+  {
+   "mask": 68717379584,
+   "class_size": 84,
+   "E": 15,
+   "deg": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    0,
+    0,
+    0
+   ],
+   "comps": [
+    6,
+    1,
+    1,
+    1
+   ],
+   "aut": 4320,
+   "cycles": {
+    "1": 84
+   },
+   "n_attractors": 84,
+   "max_period": 1,
+   "transients": 0
+  },
+  {
+   "mask": 68717379843,
+   "class_size": 84,
+   "E": 18,
+   "deg": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    2,
+    2,
+    2
+   ],
+   "comps": [
+    6,
+    3
+   ],
+   "aut": 4320,
+   "cycles": {
+    "1": 84
+   },
+   "n_attractors": 84,
+   "max_period": 1,
+   "transients": 0
+  },
+  {
+   "mask": 68719443968,
+   "class_size": 36,
+   "E": 21,
+   "deg": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    0,
+    0
+   ],
+   "comps": [
+    7,
+    1,
+    1
+   ],
+   "aut": 10080,
+   "cycles": {
+    "1": 36
+   },
+   "n_attractors": 36,
+   "max_period": 1,
+   "transients": 0
+  },
+  {
+   "mask": 68719476480,
+   "class_size": 9,
+   "E": 28,
+   "deg": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    0
+   ],
+   "comps": [
+    8,
+    1
+   ],
+   "aut": 40320,
+   "cycles": {
+    "1": 9
+   },
+   "n_attractors": 9,
+   "max_period": 1,
+   "transients": 0
+  },
+  {
+   "mask": 68719476735,
+   "class_size": 1,
+   "E": 36,
+   "deg": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "comps": [
+    9
+   ],
+   "aut": 362880,
+   "cycles": {
+    "1": 1
+   },
+   "n_attractors": 1,
+   "max_period": 1,
+   "transients": 0
+  }
+ ],
+ "total_cycles_by_len": {
+  "1": 3876,
+  "2": 4536,
+  "3": 11040
+ },
+ "total_attractors": 19452,
+ "states_on_cycles": 46068
+}

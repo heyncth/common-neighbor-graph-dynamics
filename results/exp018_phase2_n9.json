@@ -1,0 +1,11 @@
+{
+  "n": 9,
+  "fixed_classes": 20,
+  "total_labeled_graphs_in_fixed_classes": 46068,
+  "num_labeled_attractors": 19452,
+  "labeled_cycle_length_counts": {"1": 3876, "2": 4536, "3": 11040},
+  "max_labeled_period": 3,
+  "transient_graphs_within_classes": 0,
+  "labeled_cycles_gt3_count": 0,
+  "wall_seconds": 0.599212
+}

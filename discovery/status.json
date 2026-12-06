@@ -1,0 +1,193 @@
+{
+  "id": "000003",
+  "title": "Iteration of the common-neighborhood graph con(G) over all labeled graphs: attractor counts 1,2,6,23,89,451,2503,19452,149596 (n=2..10); cycles <= 3 holds for n<=10 but is FALSE in general (C_11 period 5)",
+  "status": "computer-verified n=2..10 (labeled exhaustive n<=7, host-set phase-2 n=8..10); mono/Bell proved; circulant period formula proved for C_n only; general cycle-length bound DISPROVED by C_11",
+  "proof_type": "exhaustive finite verification (four implementations), human proof for mono-variant = Bell numbers, human proof of C_n period formula",
+  "novelty": "APPARENTLY NOVEL (single-step con(G) map is known; its iteration dynamics not found in literature)",
+  "congraph_attractors_n2_to_10": [
+    1,
+    2,
+    6,
+    23,
+    89,
+    451,
+    2503,
+    19452,
+    149596
+  ],
+  "congraph_attractors_n2_to_9": [
+    1,
+    2,
+    6,
+    23,
+    89,
+    451,
+    2503,
+    19452
+  ],
+  "congraph_attractors_n2_to_7": [
+    1,
+    2,
+    6,
+    23,
+    89,
+    451
+  ],
+  "eq1_attractors_n2_to_7": [
+    1,
+    2,
+    5,
+    17,
+    127,
+    1612
+  ],
+  "mono_attractors_n2_to_7": [
+    2,
+    5,
+    15,
+    52,
+    203,
+    877
+  ],
+  "mono_note": "equals Bell numbers B_2..B_7; human proof: fixed points = cluster graphs = set partitions",
+  "quotient_attractors_n2_to_10": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    10,
+    14,
+    20,
+    28
+  ],
+  "quotient_attractors_n2_to_9": [
+    1,
+    2,
+    3,
+    5,
+    7,
+    10,
+    14,
+    20
+  ],
+  "cycle_lengths_n7": [
+    1,
+    2,
+    3
+  ],
+  "max_transient_n7": 4,
+  "n7_census": {
+    "fixed": 205,
+    "two_cycles": 126,
+    "three_cycles": 120
+  },
+  "n8_labeled_census": {
+    "fixed": 871,
+    "two_cycles": 672,
+    "three_cycles": 960,
+    "total_attractors": 2503
+  },
+  "n9_labeled_census": {
+    "fixed": 3876,
+    "two_cycles": 4536,
+    "three_cycles": 11040,
+    "total_attractors": 19452
+  },
+  "n10_labeled_census": {
+    "fixed": 18820,
+    "two_cycles": 34776,
+    "three_cycles": 96000,
+    "total_attractors": 149596
+  },
+  "n8_quotient": {
+    "states": 12346,
+    "fixed_classes": 14,
+    "max_transient": 4,
+    "all_fixed": true
+  },
+  "n9_quotient": {
+    "states": 274668,
+    "fixed_classes": 20,
+    "max_transient": 4,
+    "all_fixed": true
+  },
+  "n10_quotient": {
+    "states": 12005168,
+    "fixed_classes": 28,
+    "max_transient": 4,
+    "all_fixed": true
+  },
+  "cycles_le3_status": {
+    "n2_to_10_exhaustive": "TRUE (no cycle length > 3 found)",
+    "all_n": "FALSE",
+    "counterexample": "C_11 standard labeled cycle has period 5; witness in c11_period5_witness.json",
+    "other_counterexamples": "C_15 period 4, C_13 period 6, C_19 period 9 (same formula)"
+  },
+  "quotient_fixed_vs_labeled": "quotient fixed does NOT imply labeled fixed; C_11 class is quotient-fixed with labeled period 5",
+  "mechanism": "for odd n, con sends circulant distance set {+/- d} to {+/- 2d}; period of C_n = smallest k with 2^k = ±1 (mod n). Proved for the C_n family only, not for arbitrary graphs",
+  "open_questions": [
+    "classify period of con by graph structure / isomorphism class (replaces the disproved <=3 bound)",
+    "does any non-cycle graph have period > 3? (C_n family is known; others unverified)",
+    "growth law / closed form for attractor counts 1,2,6,23,89,451,2503,19452,149596",
+    "is the quotient-fixed-class model (disjoint unions of K_m m!=2, odd C_m, isolates) complete for all n? verified only n<=10",
+    "host-set lemma: if every quotient attractor is fixed, then labeled cycles lie only in labelings of con(G)~=G classes — formalize and prove"
+  ],
+  "disproved_hypotheses": [
+    "all attractor cycles of con have length <= 3 (disproved 2026-12-06 by C_11)"
+  ],
+  "experiments": [
+    "exp004",
+    "exp012",
+    "exp013",
+    "exp015",
+    "exp015b",
+    "exp017",
+    "exp018"
+  ],
+  "known_parts": [
+    "con(G) single-step map known from literature",
+    "cluster graph = Bell bijection classical"
+  ],
+  "date": "2026-10-04",
+  "last_updated": "2026-12-07",
+  "quotient_model": {
+    "description": "con-fixed unlabeled graphs = multiset unions of K1, Km (m>=3), Cb (b odd >=5)",
+    "euler_product": "F(x)=prod (1-x^m)^{-a_m}, a_2=0, a_m=2 if m>=5 odd else 1",
+    "Q_n_2_to_10": [
+      1,
+      2,
+      3,
+      5,
+      7,
+      10,
+      14,
+      20,
+      28
+    ],
+    "Q_model_11": 38,
+    "verified_n": 10,
+    "open_lemma": "Theorem 3(c) non-bipartite rigidity"
+  },
+  "formal_proof": {
+    "file": "proof.md",
+    "theorems": [
+      "T1 Host-Set/Orbit-Stabilizer",
+      "L2 disjoint-union + bipartite exclusion",
+      "T3 connected fixed classification (partial)",
+      "C4 Euler product Q(n)",
+      "C5 labeled L(n)"
+    ],
+    "conditional_on": "T3(c) non-bipartite rigidity"
+  },
+  "literature": [
+    "Sonntag-Teichert 2012 (iterated neighborhood graphs)",
+    "SBPO 2012 (complete common neighborhood graphs)"
+  ],
+  "period_thresholds": {
+    "first_5_cycle_n": 11,
+    "first_6_cycle_n": 12,
+    "p_11": 5,
+    "p_13": 6
+  }
+}
