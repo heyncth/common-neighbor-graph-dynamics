@@ -23,7 +23,7 @@ common-neighborhood graph** `con(G)` on labeled simple graphs.
 - `con(G₁ ⊔ G₂) ≅ con(G₁) ⊔ con(G₂)`; connected fixed points conjectured = `K_m` and odd `C_b`.
 
 Author: Nguyễn Công Thuận Huy (Lớp 10/2, THCS & THPT Nguyễn Khuyến, Đà Nẵng).
-Contact: `ncthuy.math@gmail.com`.
+Contact: `nguyencongthuanhuy@gmail.com`.
 
 ## Layout
 
