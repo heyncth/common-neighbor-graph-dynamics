@@ -16,8 +16,50 @@
 %e a(4) = 3: 4*K_1, K_3 + K_1, K_4.
 %e a(5) = 5: 5*K_1, K_3 + 2*K_1, K_4 + K_1, K_5, C_5.
 %e a(6) = 7: 6*K_1, K_3 + 3*K_1, 2*K_3, K_4 + 2*K_1, K_5 + K_1, C_5 + K_1, K_6.
-%o (PARI) \\ relies on the fixed-point characterization; matches enumeration for 2 <= n <= 10
-%o a(n) = polcoeff(prod(m=1, n, 1/(1 - x^m)^if(m==2, 0, if(m%2==1 && m>=5, 2, 1)), 1 + O(x^(n+1))), n);
+%o (Python) # unconditional brute force from the definition; practical for n <= 6
+%o from itertools import permutations
+%o def A397785(n):
+%o     P = [(u, v) for u in range(n) for v in range(u + 1, n)]
+%o     m = len(P)
+%o     idx = {p: i for i, p in enumerate(P)}
+%o     pmaps = [[idx[tuple(sorted((pm[u], pm[v])))] for u, v in P]
+%o              for pm in permutations(range(n))]
+%o     def con(E):
+%o         N = [0] * n
+%o         for i, (u, v) in enumerate(P):
+%o             if (E >> i) & 1:
+%o                 N[u] |= 1 << v
+%o                 N[v] |= 1 << u
+%o         return sum(1 << i for i, (u, v) in enumerate(P) if N[u] & N[v])
+%o     def relabel(E, mp):
+%o         M = 0
+%o         while E:
+%o             lsb = E & -E
+%o             M |= 1 << mp[lsb.bit_length() - 1]
+%o             E ^= lsb
+%o         return M
+%o     def canon(E):
+%o         return min(relabel(E, mp) for mp in pmaps)
+%o     seen_E, reps = set(), []
+%o     for s in range(1 << m):
+%o         if s not in seen_E:
+%o             orb = {relabel(s, mp) for mp in pmaps}
+%o             seen_E.update(orb)
+%o             reps.append(min(orb))
+%o     nxt = {c: canon(con(c)) for c in reps}
+%o     seen, cycles = set(), 0
+%o     for c0 in nxt:
+%o         if c0 in seen:
+%o             continue
+%o         path, cur = set(), c0
+%o         while cur not in seen and cur not in path:
+%o             path.add(cur)
+%o             cur = nxt[cur]
+%o         if cur in path:
+%o             cycles += 1
+%o         seen.update(path)
+%o     return cycles
+%o print([A397785(n) for n in range(2, 7)])  # [1, 2, 3, 5, 7]; n=10 needs geng+BLISS
 %Y Cf. A000088 (unlabeled graphs on n nodes), A000041 (partitions of n), A006125 (labeled graphs on n nodes), A399891 (labeled cycles of con).
 %K nonn,more
 %O 2,3
