@@ -1,34 +1,38 @@
 %S 1,2,6,23,89,451,2503,19452,149596
 %N Number of cycles of the common-neighbor map con acting on labeled simple graphs on n vertices.
 %C For a simple graph G on n vertices, con(G) is the simple graph on the same vertex set in which u != v are adjacent iff u and v have at least one common neighbor in G (adjacency in G is irrelevant).
-%C a(n) counts cycles (attractors) of this map on the 2^(n*(n-1)/2) labeled simple graphs on n vertices, not the total number of cyclic states. Verified by exhaustive enumeration of isomorphism classes for 2 <= n <= 10 (geng + BLISS) combined with the orbit-stabilizer theorem.
+%C a(n) counts cycles (attractors) of this map on the 2^(n*(n-1)/2) labeled simple graphs on n vertices, not the total number of cyclic states. Verified by exhaustive enumeration of isomorphism classes for 2 <= n <= 10 (geng + BLISS) combined with the orbit-stabilizer theorem; see the linked repository.
 %C Cycle lengths for n <= 10 are 1, 2, or 3. Breakdown by cycle length (c_1, c_2, c_3): n=5: (17, 6, 0); n=7: (205, 126, 120); n=10: (18820, 34776, 96000).
 %C Assuming every cycle on isomorphism classes is a fixed point (Hypothesis H in A397785, verified for n <= 10 and open in general), the attractors are disjoint unions of K_1, cliques K_m (m >= 3), and odd cycles C_b (b >= 5). On C_b, con doubles step distances mod b, giving period p(b) = min{t >= 1 : 2^t == +-1 (mod b)} (note that b | (2^(2t) - 1) is necessary but not sufficient for composite b, failing first at b = 15, t = 2 where p(15) = 4).
 %C Under this hypothesis, period 5 first appears at n = 11 via C_11 (11!/(22*5) = 362880 labeled 5-cycles), giving conjectural values a(11) = 1316373 and a(12) = 11629039 (not yet verified by exhaustive enumeration).
 %H Nguyen Cong Thuan Huy, <a href="https://github.com/heyncth/common-neighbor-graph-dynamics">Code and verification data</a>.
-%F Assuming every cycle on isomorphism classes is a fixed point (verified for 2 <= n <= 10):
-%F a(n) = Sum_{[G]} n! / (|Aut(G)| * per(G)), summed over isomorphism classes [G] of disjoint unions of K_1, K_m (m >= 3), and odd cycles C_b (b >= 5) on n vertices, where per(G) is the lcm of component periods (p(K_m) = 1, p(C_b) = min{t >= 1 : 2^t == +-1 (mod b)}).
-%F Equivalently, a(n) = Sum_{k>=1} (1/k) * Sum_{d|k} mu(k/d) * n! * [z^n] exp(exp(z) - 1 - z^2/2 + Sum_{b odd >= 5, 2^d == +-1 (mod b)} z^b/(2*b)).
+%F a(n) = Sum_{[G]} n! / (|Aut(G)| * per(G)), summed over isomorphism classes [G] of disjoint unions of K_1, K_m (m >= 3), and odd cycles C_b (b >= 5) on n vertices, where per(G) is the lcm of component periods (p(K_m) = 1, p(C_b) = min{t >= 1 : 2^t == +-1 (mod b)}); valid under Hypothesis H (verified for 2 <= n <= 10).
+%F Equivalently under H, a(n) = Sum_{k>=1} (1/k) * Sum_{d|k} mu(k/d) * n! * [z^n] exp(exp(z) - 1 - z^2/2 + Sum_{b odd >= 5, 2^d == +-1 (mod b)} z^b/(2*b)).
 %e a(5) = 23: 17 labeled fixed points + 6 two-cycles (the 12 labeled 5-cycles pair up into 6 cycles of length 2).
 %e a(7) = 451: 205 fixed points + 126 two-cycles + 120 three-cycles (covering 205 + 2*126 + 3*120 = 817 cyclic labeled graphs).
 %e a(10) = 149596: 18820 fixed points + 34776 two-cycles + 96000 three-cycles (covering 376372 cyclic labeled graphs).
-%o (Python) # relies on the fixed-point hypothesis; matches enumeration for 2 <= n <= 10
-%o from math import factorial as f, gcd
-%o def per(b):
-%o     t = 1
-%o     while pow(2, t, b) not in (1, b - 1): t += 1
-%o     return t
+%o (Python) # unconditional brute force from the definition; practical for n <= 7
+%o def con(n, E):
+%o     P = [(u,v) for u in range(n) for v in range(u+1,n)]
+%o     N = [0]*n
+%o     for i,(u,v) in enumerate(P):
+%o         if E>>i & 1: N[u] |= 1<<v; N[v] |= 1<<u
+%o     R = 0
+%o     for i,(u,v) in enumerate(P):
+%o         if N[u] & N[v]: R |= 1<<i
+%o     return R
 %o def a(n):
-%o     comps = [(m, f(m), 1) for m in range(1, n + 1) if m != 2] + [(b, 2 * b, per(b)) for b in range(5, n + 1, 2)]
-%o     def rec(i, rem, aut, p):
-%o         if rem == 0: return f(n) // (aut * p)
-%o         if i == len(comps): return 0
-%o         s, A, q = comps[i]; tot = 0; m = 0
-%o         while m * s <= rem:
-%o             tot += rec(i + 1, rem - m * s, aut * f(m) * A**m, p * q // gcd(p, q) if m else p)
-%o             m += 1
-%o         return tot
-%o     return rec(0, n, 1, 1)
+%o     P = [(u,v) for u in range(n) for v in range(u+1,n)]
+%o     m = len(P); seen = set(); c = 0
+%o     for s in range(1<<m):
+%o         if s in seen: continue
+%o         path = set(); cur = s
+%o         while cur not in path and cur not in seen:
+%o             path.add(cur); cur = con(n, cur)
+%o         if cur in path: c += 1
+%o         seen |= path; seen.add(cur)
+%o     return c
+%o print([a(n) for n in range(2,8)])  # [1,2,6,23,89,451]; n=10 needs geng+BLISS
 %Y Cf. A000088 (unlabeled graphs on n nodes), A006125 (labeled graphs on n nodes), A397785 (cycles on isomorphism classes).
 %K nonn,more
 %O 2,2
